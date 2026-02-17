@@ -1,0 +1,43 @@
+.campaign-container {
+  margin-top: 30px;
+}
+
+.campaign-card {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.campaign-card .card-header {
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  padding: 12px 18px;
+}
+.card-header{
+  text-transform: uppercase;
+}
+
+.campaign-card .card-body {
+  padding: 20px;
+}
+
+.disabled-card {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+button.MuiButton-contained {
+  padding: 10px;
+  font-weight: 600;
+}
+
+.react-select__control {
+  min-height: 38px;
+}
+
+.alert {
+  border-radius: 10px;
+}
+.btn_custom{
+  background: linear-gradient(135deg, #6a5bff, #6ee0ff);
+}

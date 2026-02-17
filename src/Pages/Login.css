@@ -1,0 +1,146 @@
+/* MAIN PAGE */
+.login-main {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 1;
+}
+
+
+.particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+/* CARD CENTER */
+.login-card-wrapper {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 420px;
+  padding: 30px 20px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e4e4e4;
+}
+.login-card img{
+  margin: auto;
+  display: block;
+  width: 130px;
+}
+/* Title */
+.brand-title {
+  font-weight: 700;
+  color: #6f2dc0;
+}
+
+/* INPUT GROUP WITH ICONS */
+.login-input .input-group-text {
+  background: #ffffff;
+  border-right: none;
+  color: #6f2dc0;
+  font-size: 15px;
+  border-radius: 6px 0 0 6px;
+}
+
+.login-input .form-control {
+  border-left: none;
+  height: 45px;
+  font-size: 14px;
+  border-radius: 0 6px 6px 0;
+  box-shadow: none !important;
+}
+
+.login-input .form-control:focus {
+  border-color: #c90bfc !important;
+}
+
+/* Buttons */
+.login-btn {
+  background: #c90bfc;
+  color: white;
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+}
+
+.login-btn:hover {
+  background: #9f00c7;
+}
+
+/* Forgot */
+.forgot-text {
+  font-size: 13px;
+  color: #6d00bb;
+  text-decoration: none;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  border-top: 1px solid #ddd;
+  position: relative;
+}
+
+.divider span {
+  background: white;
+  padding: 0 10px;
+  position: relative;
+  top: -12px;
+  font-size: 14px;
+}
+
+/* Social Login Buttons */
+.social-login .btn i {
+  font-size: 14px;
+}
+
+/* Register */
+.register-text {
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .login-card {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .login-input .form-control {
+    font-size: 13px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+  }
+
+  .brand-title {
+    font-size: 26px;
+  }
+}
